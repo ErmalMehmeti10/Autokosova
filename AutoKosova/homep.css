@@ -1,0 +1,582 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  color: white;
+  background: #0b0b0d;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 15px 4%;
+  white-space: nowrap;
+}
+
+.LogoLink, .contenierNav, .NavRight, .ProfileNav {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.contenierNav {
+  flex: 1;
+  justify-content: center;
+  gap: 6px;
+}
+
+.NavRight {
+  gap: 22px;
+}
+.Logo {
+  height: 60px;
+  width: auto;
+}
+
+.LogoText {
+  font-size: 1.6rem;
+  font-weight: bold;
+  font-style: italic;
+}
+
+.LogoText span, .contentBody h1 span, .sellText span, .slide h2 {
+  color: #f07c2e;
+}
+
+.contenierNav a {
+  padding: 8px 18px;
+  border-radius: 20px;
+}
+
+.contenierNav a.active {
+  background: #f07c2e;
+}
+
+.NavIcon {
+  position: relative;
+}
+
+.NavIcon img {
+  width: 22px;
+}
+
+.badge {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  padding: 1px 5px;
+  font-size: 10px;
+  background: red;
+  border-radius: 50%;
+}
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+
+.conteinerPar {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 15px;
+  min-height: 360px;
+  padding: 20px 5%;
+  background:
+    linear-gradient(90deg, rgba(11, 11, 13, 0.95) 20%, rgba(11, 11, 13, 0.1) 70%),
+    url("images/backround.png") right 55% / cover no-repeat;
+}
+
+
+.tag {
+  display: inline-block;
+  padding: 6px 14px;
+  margin-bottom: 15px;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  background: rgba(255, 255, 255, 0.1);
+  border-left: 4px solid #f07c2e;
+}
+
+.contentBody h1 {
+  font-size: 2.6rem;
+  font-style: italic;
+  line-height: 1.1;
+}
+
+.Parag1 {
+  margin-top: 12px;
+}
+
+.inputDiv {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  max-width: 900px;
+  padding: 10px;
+  background: rgba(20, 20, 22, 0.85);
+  border: 1px solid #3a3a40;
+  border-radius: 15px;
+}
+
+.inputDiv input, .inputDiv select {
+  flex: 1;
+  min-width: 120px;
+  height: 42px;
+  padding: 0 10px;
+  color: white;
+  background: #26262b;
+  border: 1px solid #3a3a40;
+  border-radius: 10px;
+}
+
+.inputDiv button {
+  height: 42px;
+  padding: 0 28px;
+  color: white;
+  background: #f07c2e;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.conteinerDyt {
+  position: relative;
+  overflow: hidden;
+  margin: 30px 5%;
+  border-radius: 15px;
+}
+
+.track {
+  display: flex;
+  transition: transform 0.5s;
+}
+
+.slide {
+  flex: 0 0 100%;
+  padding: 30px;
+  text-align: center;
+  background: #18181b;
+}
+
+.slide img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.slide a, .sellBtn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 24px;
+  color: #f07c2e;
+  border: 1px solid #f07c2e;
+  border-radius: 30px;
+}
+
+.suv, .sedan, .cabriolet, .coupe {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 240px;
+}
+
+.suv {
+  background:
+    linear-gradient(90deg, #0b0b0d 20%, rgba(11, 11, 13, 0.3) 70%, rgba(11, 11, 13, 0.1)),
+    url("images/suv.png") center 65% / cover;
+}
+
+.sedan {
+  background:
+    linear-gradient(90deg, #0b0b0d 20%, rgba(11, 11, 13, 0.3) 70%, rgba(11, 11, 13, 0.1)),
+    url("images/sedan.jpg") center 65% / cover;
+}
+
+.cabriolet {
+  background:
+    linear-gradient(90deg, #0b0b0d 20%, rgba(11, 11, 13, 0.3) 70%, rgba(11, 11, 13, 0.1)),
+    url("images/cabriolet.jpg") center 65% / cover;
+}
+
+.coupe {
+  background:
+    linear-gradient(90deg, #0b0b0d 20%, rgba(11, 11, 13, 0.3) 70%, rgba(11, 11, 13, 0.1)),
+    url("images/coupe.jpg") center 65% / cover;
+}
+
+
+.btn {
+  position: absolute;
+  top: 50%;
+  margin-top: -20px;
+  width: 40px;
+  height: 40px;
+  color: white;
+  background: rgba(0, 0, 0, 0.6);
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.prev {
+  left: 10px;
+}
+
+.next {
+  right: 10px;
+}
+
+.Features ul {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 5% 30px;
+  background: #18181b;
+  border: 1px solid #3a3a40;
+  border-radius: 15px;
+}
+
+.Features li {
+  flex: 1;
+  min-width: 200px;
+  padding: 20px;
+  text-align: center;
+}
+
+.Features p, .PopularHead p, .right p, .sellText p {
+  font-size: 0.9rem;
+  color: #b5b5ba;
+}
+
+.Popular {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 0 5%;
+  margin-bottom: 30px;
+}
+
+.PopularHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.PopularHead a {
+  padding: 10px 20px;
+  border: 1px solid #3a3a40;
+  border-radius: 20px;
+}
+
+.Car {
+  flex: 1;
+  min-width: 220px;
+  overflow: hidden;
+  background: #18181b;
+  border: 1px solid #3a3a40;
+  border-radius: 15px;
+}
+
+.left {
+  position: relative;
+}
+
+.left img {
+  display: block;
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.available {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 3px 10px;
+  font-size: 0.75rem;
+  background: #1f9d55;
+  border-radius: 12px;
+}
+
+.right {
+  padding: 15px;
+}
+
+.right p {
+  margin-top: 4px;
+}
+
+.right .Price {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #f07c2e;
+}
+
+.right button {
+  width: 100%;
+  height: 38px;
+  margin-top: 10px;
+  color: white;
+  background: #26262b;
+  border: 1px solid #3a3a40;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.Sell {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+
+  flex-wrap: wrap;
+  gap: 50px;
+  margin: 0 5% 30px;
+  padding: 25px 30px;
+  background:
+  linear-gradient(90deg, rgba(11, 11, 13, 0.9) 30%, rgba(11, 11, 13, 0.2)),
+  url("images/handoff.png.png") center / cover;
+min-height: 160px;
+  border: 1px solid #3a3a40;
+  border-radius: 15px;
+}
+
+.sellIcon, .sellKey {
+  height: 70px;
+}
+
+.sellBtn {
+  margin-top: 0;
+  padding: 14px 32px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #f07c2e;
+  background: rgba(0, 0, 0, 0.35);
+  border: 2px solid #f07c2e;
+  border-radius: 40px;
+}
+
+footer {
+  padding: 20px;
+  text-align: center;
+  color: #b5b5ba;
+}
+.footer {
+    background: #080808;
+    color: white;
+    padding: 40px 6% 20px;
+    border-top: 3px solid #d88a35;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    padding-bottom: 35px;
+}
+
+.footer-logo {
+    flex: 1.5;
+}
+
+.footer-logo h2 {
+    color: #e5a04b;
+    font-size: 38px;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.footer-logo p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.social {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.social a {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #e5a04b;
+    border-radius: 50%;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 0 10px #a86420;
+}
+
+.footer-links {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer h3 {
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.footer-links a:hover {
+    color: #e5a04b;
+}
+
+.footer-contact {
+    flex: 1.5;
+}
+
+.footer-contact p {
+    margin: 15px 0;
+    font-size: 16px;
+}
+
+.subscribe-title {
+    margin-top: 25px;
+}
+
+.subscribe {
+    display: flex;
+    gap: 12px;
+}
+
+.subscribe input {
+    width: 100%;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #d88a35;
+    border-radius: 10px;
+    background: #171c28;
+    color: white;
+}
+
+.subscribe button {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 25px;
+    background: #e5a04b;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 12px #a86420;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #d88a35;
+    padding-top: 20px;
+    font-size: 14px;
+}
+
+.footer-bottom div {
+    display: flex;
+    gap: 25px;
+}
+
+.footer-bottom a {
+    color: white;
+    text-decoration: none;
+}
+
+@media (max-width: 900px) {
+    .footer-content {
+        flex-wrap: wrap;
+    }
+
+    .footer-logo,
+    .footer-links,
+    .footer-contact {
+        flex: 1 1 40%;
+    }
+}
+
+@media (max-width: 600px) {
+    .footer-content {
+        flex-direction: column;
+        gap: 30px;
+    }
+    .footer-logo,
+    .footer-links,
+    .footer-contact {
+        width: 100%;
+    }
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+    .footer-bottom div {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .subscribe {
+        flex-wrap: wrap;
+    }
+    .subscribe button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 1000px) {
+  nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    white-space: normal;
+  }
+}
+
+@media (max-width: 700px) {
+  nav {
+    flex-direction: column;
+  }
+
+  .contentBody h1 {
+    font-size: 2rem;
+  }
+
+  .PopularHead {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .sellKey {
+    display: none;
+  }
+  
+}
