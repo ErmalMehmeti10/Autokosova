@@ -18,7 +18,7 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
-  background: url("background.jpg");
+  background: url("images/background.jpg");
   background-position: center;
   background-size: cover;
   overflow-x: hidden;
@@ -238,7 +238,9 @@ button.ghost:hover {
   left: -100%;
   width: 200%;
   height: 100%;
-  background: url("newlogin2.webp") center / cover no-repeat;
+  background: url("images/newlogin2.webp")  ;
+  background-position: center;
+  background-size: cover;
   color: white;
   transform: translateX(0);
   transition: transform 0.7s ease-in-out;
@@ -300,7 +302,7 @@ button.ghost:hover {
   margin: 0 auto 30px;
   padding: 25px 30px;
   color: wheat;
-  background-image: url(logoStart.png);
+  background-image: url(images/handoff.png.png);
   background-position: center;
   background-size: cover;
   min-height: 160px;
