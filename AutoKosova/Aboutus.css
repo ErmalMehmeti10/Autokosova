@@ -1,0 +1,621 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+html {
+    width: 100%;
+    
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    background-color: #000000;
+    color: #d3d4da;
+}
+
+#Conteiner-aboutus {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+
+
+.Conteiner-Navi {
+    width: 100%;
+    min-height: 360px;
+    
+    display: flex;
+    flex-direction: column;
+    background-image: url(images/backround.png);
+    background-size: cover;
+    background-position: center;
+    border-bottom: 3px solid rgb(57, 56, 54);
+}
+
+.Conteiner-Navi nav {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom:1px solid rgba(229, 104, 0,0.7);
+}
+p{
+    color:rgb(170, 168, 168) ;
+}
+
+
+.contenierNav {
+    display: flex;
+    align-items: center;
+    gap: 38px;
+}
+
+.contenierNav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    
+}
+
+.contenierNav a:hover {
+    color: #ff7900;
+}
+
+.contenierNav a:last-child {
+    color: #ff7900;
+}
+
+.ProfileNav {
+    padding: 11px 23px;
+    background: #ff7900;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 650;
+    transition: .3s;
+}
+
+.ProfileNav:hover {
+    background: #e56800;
+}
+
+.About-Title {
+    margin-top: auto;
+    margin-bottom: 45px;
+    display: flex;
+    padding-left: 20px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    color: rgb(247, 207, 182);
+}
+
+
+
+.About-Title h1 {
+    font-size: 72px;
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.About-Title h1 span {
+    color: #ffffff;
+}
+
+.About-Title p {
+    font-size: 19px;
+}
+
+
+.Conteiner-Sension2 {
+    width: 92%;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.Garage-Image {
+    width: 47%;
+    height: 210px;
+    
+}
+
+.Sension2-paragrafs {
+    width: 49%;
+}
+
+
+.Sension2-paragrafs h2 {
+    font-size: 32px;
+    font-weight: 750;
+}
+
+.Sension2-paragrafs p {
+    font-size: 17px;
+    line-height: 1.6;
+    color: #acb1c1;
+}
+
+.Sension2-OurMission {
+
+    width: 100%;
+    min-height: 140px;
+    padding: 25px;
+    border-radius: 13px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    background-image: url("images/coupe.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.Sension2-OurMission h2 {
+    font-size: 30px;
+    color: #e56800;
+}
+
+.Sension2-OurMission p {
+    max-width: 400px;
+    color: #ff7900;
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+.Mission-Icon {
+    color: #ff7900;
+}
+.conteiner-WhyUS {
+    width: 92%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    text-align: center;
+}
+
+.WhyUS-Card {
+    width: 25%;
+    min-height: 120px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    border-right: 1px solid #d2d4da;
+}
+
+.WhyUS-Card:last-child {
+    border-right: none;
+}
+
+.WhyUS-Icon {
+    color: #ff7900;
+    font-size:clamp(50px,55px,60px);
+}
+
+.WhyUS-Card h4 {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.WhyUS-Card p {
+    font-size: 15px;
+    color: #adb1c0;
+}
+
+
+
+.Conteiner-statistics {
+    width: 92%;
+    min-height: 165px;
+    margin: auto;
+    padding: 25px 30px;
+    border-radius: 15px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    background:
+        linear-gradient(rgba(8,10,15,.85), rgba(8,10,15,.85)),
+        url("images/Bmw2AboutUs.png");
+    background-size: cover;
+    background-position: center;
+}
+
+.Statistics-Title {
+    width: 27%;
+    padding-right: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.Statistics-Title h2 {
+    font-size: 30px;
+}
+
+.Statistics-Title p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.Statistics-Card {
+    flex: 1;
+    min-height: 90px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 5px;
+    border-left: 1px solid #888;
+}
+
+.Statistics-Icon {
+    color: #ff7900;
+    font-size: 35px;
+}
+
+.Statistics-Card h4 {
+    font-size: 26px;
+}
+
+.Statistics-Card p {
+    font-size: clamp(21px,23px,25px);
+}
+
+
+
+.ConteinerOurValue {
+    width: 92%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.OurValue-Image {
+    width: 47%;
+    height: 200px;
+    border-radius: 12px;
+}
+
+.OurValue-paragrfs {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.OurValue-paragrfs h2 {
+    font-size: 32px;
+    font-weight: 750;
+}
+
+.OurValue-paragrfs p {
+    font-size: 17px;
+    color: #bcbfc9;
+}
+
+.Value-Item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+
+
+.conteiner-ContactUs {
+    width: 92%;
+    min-height: 140px;
+    margin: auto;
+    margin-bottom: 15px;
+    padding: 22px 35px;
+    border-radius: 15px;
+    color: white;
+    background:
+        linear-gradient(rgba(8,10,15,.85), rgba(8,10,15,.85)),
+        url("images/handoff.png.png");
+    background-size: cover;
+    background-position: center;
+}
+
+.ContactUs-paragraf {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.ContactUs-Text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+}
+
+.ContactUs-Text h2 {
+    font-size: 27px;
+}
+
+.ContactUs-Text p {
+    font-size: 16px;
+}
+
+.ContactUs-Text button {
+    margin-top: 8px;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 30px;
+    background: #ff7900;
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    
+}
+
+.ContactUs-Text button:hover {
+    background: #e56800;
+}
+
+.ContactUs-Car {
+    width: 180px;
+    height: 80px;
+    object-fit: contain;
+}
+
+
+
+@media (max-width: 768px) {
+
+    .Conteiner-Navi {
+        min-height: 320px;
+    }
+
+    .Logo {
+        width: 120px;
+    }
+
+    .contenierNav {
+        gap: 18px;
+    }
+
+    .contenierNav a {
+        font-size: 14px;
+    }
+
+    .ProfileNav {
+        padding: 9px 14px;
+        font-size: 13px;
+    }
+
+    .About-Title h1 {
+        font-size: 55px;
+    }
+
+    .Conteiner-Sension2 {
+        display: flex;
+        gap: 20px;
+    }
+
+    .Garage-Image {
+        height: 180px;
+    }
+
+    .Sension2-paragrafs h2 {
+        font-size: 26px;
+    }
+
+    .Sension2-paragrafs p {
+        font-size: 14px;
+    }
+
+    .Conteiner-statistics {
+        flex-wrap: wrap;
+    }
+
+    .Statistics-Title {
+        width: 100%;
+        text-align: center;
+    }
+
+    .Statistics-Card {
+        flex: 1 1 25%;
+    }
+}
+
+@media (max-width: 480px) {
+
+    #Conteiner-aboutus {
+        gap: 20px;
+    }
+
+    .Conteiner-Navi {
+        min-height: 290px;
+        padding: 15px 4%;
+    }
+
+    .Conteiner-Navi nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .Logo {
+        width: 115px;
+    }
+
+    .contenierNav {
+        width: 100%;
+        justify-content: center;
+        gap: 17px;
+    }
+
+    .contenierNav a {
+        font-size: 13px;
+    }
+
+    .About-Title {
+        margin-bottom: 25px;
+    }
+
+    .About-Title h1 {
+        font-size: 43px;
+    }
+
+    .About-Title p {
+        font-size: 14px;
+    }
+
+    .Conteiner-Sension2 {
+        width: 90%;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .Garage-Image {
+        width: 100%;
+        height: 180px;
+    }
+
+    .Sension2-paragrafs {
+        width: 100%;
+    }
+
+    .Sension2-paragrafs h2,
+    .OurValue-paragrfs h2 {
+        font-size: 26px;
+    }
+
+    .Sension2-paragrafs p {
+        font-size: 15px;
+    }
+
+    .Sension2-OurMission {
+        width: 100%;
+        min-height: 130px;
+        padding: 20px;
+    }
+
+    .Sension2-OurMission h2 {
+        font-size: 24px;
+    }
+
+    .Sension2-OurMission p {
+        font-size: 15px;
+    }
+
+    .conteiner-WhyUS {
+        width: 92%;
+        flex-wrap: wrap;
+        gap: 15px 0;
+    }
+
+    .WhyUS-Card {
+        width: 50%;
+        border: none;
+    }
+
+    .WhyUS-Icon {
+        font-size: 32px;
+    }
+
+    .WhyUS-Card h4 {
+        font-size: 16px;
+    }
+
+    .WhyUS-Card p {
+        font-size: 13px;
+    }
+
+    .Conteiner-statistics {
+        width: 94%;
+        padding: 20px 10px;
+        gap: 15px 5px;
+    }
+
+    .Statistics-Title {
+        width: 100%;
+        text-align: center;
+    }
+
+    .Statistics-Title h2 {
+        font-size: 25px;
+    }
+
+    .Statistics-Card {
+        flex: 1 1 40%;
+        border: none;
+    }
+
+    .Statistics-Card h4 {
+        font-size: 22px;
+    }
+
+    .Statistics-Card p {
+        font-size: 12px;
+    }
+
+    .ConteinerOurValue {
+        width: 90%;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .OurValue-Image {
+        width: 100%;
+        height: 180px;
+    }
+
+    .OurValue-paragrfs {
+        width: 100%;
+    }
+
+    .OurValue-paragrfs p {
+        font-size: 15px;
+    }
+
+    .conteiner-ContactUs {
+        width: 94%;
+        padding: 20px;
+    }
+
+    .ContactUs-paragraf {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .ContactUs-Text {
+        align-items: center;
+    }
+
+    .ContactUs-Text h2 {
+        font-size: 22px;
+    }
+
+    .ContactUs-Text p {
+        font-size: 14px;
+    }
+
+    .ContactUs-Car {
+        width: 150px;
+    }
+}
