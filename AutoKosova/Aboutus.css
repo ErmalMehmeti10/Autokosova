@@ -291,6 +291,7 @@ p{
 
 .OurValue-Image {
     width: 47%;
+    object-fit: cover;
     height: 200px;
     border-radius: 12px;
 }
