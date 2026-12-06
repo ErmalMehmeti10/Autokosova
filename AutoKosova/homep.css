@@ -22,78 +22,55 @@ ul {
 img {
   max-width: 100%;
 }
+header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 5;
+  border-bottom: 1px solid #f07c2e;
+  background: linear-gradient(rgba(0, 0, 0, 0.7), transparent);
+}
 
 nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 20px;
-  padding: 15px 4%;
-  white-space: nowrap;
+  padding: 12px 5%;
 }
 
-.LogoLink, .contenierNav, .NavRight, .ProfileNav {
-  display: flex;
-  align-items: center;
-  gap: 12px;
+.Logo {
+  height: 50px;
 }
 
 .contenierNav {
-  flex: 1;
-  justify-content: center;
-  gap: 6px;
+  display: flex;
+  gap: 40px;
 }
 
-.NavRight {
-  gap: 22px;
-}
-.Logo {
-  height: 60px;
-  width: auto;
+.contenierNav a:hover,
+.contenierNav a.active {
+  color: #f07c2e;
 }
 
-.LogoText {
-  font-size: 1.6rem;
+.ProfileNav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 22px;
   font-weight: bold;
-  font-style: italic;
+  background: #f07c2e;
+  border-radius: 30px;
+}
+
+.navIcon {
+  height: 16px;
 }
 
 .LogoText span, .contentBody h1 span, .sellText span, .slide h2 {
   color: #f07c2e;
 }
 
-.contenierNav a {
-  padding: 8px 18px;
-  border-radius: 20px;
-}
-
-.contenierNav a.active {
-  background: #f07c2e;
-}
-
-.NavIcon {
-  position: relative;
-}
-
-.NavIcon img {
-  width: 22px;
-}
-
-.badge {
-  position: absolute;
-  top: -8px;
-  right: -8px;
-  padding: 1px 5px;
-  font-size: 10px;
-  background: red;
-  border-radius: 50%;
-}
-
-.avatar {
-  width: 32px;
-  height: 32px;
-  border-radius: 50%;
-}
 
 .conteinerPar {
   display: flex;
@@ -101,7 +78,7 @@ nav {
   justify-content: center;
   gap: 15px;
   min-height: 360px;
-  padding: 20px 5%;
+  padding: 100px 5% 20px;
   background:
     linear-gradient(90deg, rgba(11, 11, 13, 0.95) 20%, rgba(11, 11, 13, 0.1) 70%),
     url("images/backround.png") right 55% / cover no-repeat;
@@ -517,18 +494,7 @@ footer {
 }
 
 @media (max-width: 1000px) {
-  nav {
-    flex-wrap: wrap;
-    justify-content: center;
-    white-space: normal;
-  }
-
-  .contenierNav {
-    flex: 1 1 100%;
-    flex-wrap: wrap;
-    order: 3;
-  }
-
+ 
   .conteinerPar {
     min-height: 0;
   }
@@ -565,10 +531,11 @@ footer {
 }
 
 @media (max-width: 700px) {
-  nav {
-    flex-direction: column;
-  }
 
+nav { 
+  flex-wrap: wrap; justify-content: center; gap: 12px; }
+  
+  
   .conteinerPar {
     padding: 30px 5%;
     background:
@@ -660,13 +627,7 @@ footer {
 }
 
 @media (max-width: 480px) {
-  .Logo {
-    height: 48px;
-  }
-
-  .contenierNav a {
-    padding: 6px 12px;
-  }
+ 
 
   .contentBody h1 {
     font-size: 1.7rem;
