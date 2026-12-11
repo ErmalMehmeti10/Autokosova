@@ -1,0 +1,387 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   
+}
+
+html {
+    width: 100%;
+    min-height: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+
+    background:
+        linear-gradient(rgba(15, 18, 22, 0.55), rgba(15, 18, 22, 0.55)),
+        url("Bacground2.jpg");
+        background-position: center;
+        background-size: cover;
+
+    color: white;
+}
+
+.MainSell {
+    width: 92%;
+    max-width: 1450px;
+    margin: 30px auto;
+}
+
+.MainSell h1 {
+    font-size: clamp(23px, 3vw, 34px);
+    margin-bottom: 22px;
+}
+.SellLayout {
+    width: 100%;
+
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+.conteinerSell {
+    flex: 1 1 550px;
+    min-width: 0;
+
+    padding: clamp(15px, 2.5vw, 25px);
+
+    background: #151e2b;
+    border: 1px solid #3b4657;
+    border-radius: 13px;
+}
+
+.conteinerSell h3 {
+    font-size: 16px;
+    margin: 20px 0 12px;
+}
+
+.conteinerSell h3:first-child {
+    margin-top: 0;
+}
+.conteinerSell input,
+.conteinerSell select,
+.conteinerSell textarea {
+    width: 100%;
+    min-width: 0;
+    height: 45px;
+    padding: 0 12px;
+
+    background: #222d3c;
+    color: white;
+
+    border: 1px solid #465365;
+    border-radius: 9px;
+    outline: none;
+
+    font-size: 14px;
+    transition: .3s;
+}
+
+.conteinerSell input::placeholder,
+.conteinerSell textarea::placeholder {
+    color: #b1bac6;
+}
+
+.conteinerSell select {
+    color: #b1bac6;
+}
+
+.conteinerSell input:focus,
+.conteinerSell select:focus,
+.conteinerSell textarea:focus {
+    border-color: #ff8500;
+}
+.BasicInfo,
+.TechnicalInfo {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.BasicInfo input,
+.BasicInfo select,
+.TechnicalInfo input,
+.TechnicalInfo select {
+    flex: 1 1 150px;
+    min-width: 0;
+}
+
+.Gallery {
+    display: flex;
+    align-items: stretch;
+    gap: 12px;
+}
+
+.UploadPhoto {
+    flex: 1 1 130px;
+    min-width: 0;
+    min-height: 114px;
+
+    background: #222d3c;
+    border: 1px dashed #ff8500;
+    border-radius: 10px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+    transition: .3s;
+}
+
+.UploadPhoto:hover {
+    background: #2a3748;
+}
+
+.UploadPhoto span {
+    width: 30px;
+    height: 30px;
+
+    background: #ff8500;
+    color: white;
+    font-size: 25px;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 7px;
+}
+
+.UploadPhoto strong {
+    font-size: 14px;
+}
+
+.UploadPhoto p {
+    font-size: 13px;
+    color: #abb5c2;
+}
+
+.UploadPhoto input {
+    display: none;
+}
+.PhotoGrid {
+    flex: 1.5 1 200px;
+    min-width: 0;
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.PhotoGrid img {
+    width: calc((100% - 16px) / 3);
+    height: 53px;
+
+    object-fit: cover;
+    border-radius: 7px;
+    border: 1px solid #394658;
+
+    cursor: pointer;
+    transition: .3s;
+}
+
+.PhotoGrid img:hover {
+    border-color: #ff8500;
+}
+
+
+
+.ContactInfo {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 12px;
+}
+
+.ContactInfo input {
+    flex: 1 1 150px;
+    height: 46px;
+}
+
+.ContactInfo textarea {
+    flex: 2 1 250px;
+    height: 76px;
+    padding: 12px;
+    resize: vertical;
+}
+
+
+
+.SubmitButton {
+    width: 100%;
+    min-height: 46px;
+    margin-top: 17px;
+
+    background: linear-gradient( #ff8500, #ff7000);
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    
+}
+
+.SubmitButton:hover {
+    background: #e66c00;
+}
+
+.Conteiner-Description {
+    flex: 0 1 360px;
+    width: 100%;
+    min-width: 0;
+    margin: auto;
+}
+
+.PreviewCard {
+    width: 100%;
+    min-height: 410px;
+
+    background: #19191b;
+    border: 1px solid #39393d;
+    border-radius: 17px;
+    overflow: hidden;
+}
+.CarImage {
+    width: 100%;
+    height: 180px;
+}
+
+.CarImage img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+
+
+.Description-paragrafs {
+    padding: 15px 16px 18px;
+}
+
+.Description-paragrafs h2 {
+    color: white;
+    font-size: 27px;
+    line-height: 1.2;
+    margin-bottom: 3px;
+}
+
+.Description-paragrafs .SubTitle,
+.Description-paragrafs .Mileage {
+    color: #b5b5b9;
+    font-size: 16px;
+    margin-bottom: 3px;
+}
+
+.CarPrice {
+    color: #ff7900;
+    font-size: 23px;
+    margin: 5px 0 13px;
+}
+
+
+
+
+.ContinueButton {
+    width: 100%;
+    min-height: 43px;
+
+    background: #27272b;
+    border: 1px solid #3b3b40;
+    border-radius: 12px;
+
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: .3s;
+}
+
+
+
+
+
+
+@media (max-width: 850px) {
+
+    .SellLayout {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .conteinerSell {
+        width: 100%;
+        flex: 1 1 auto;
+    }
+
+    .Conteiner-Description {
+        width: 100%;
+        max-width: 360px;
+        flex: 1 1 auto;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    body {
+        background-attachment: scroll;
+    }
+
+    nav {
+        justify-content: space-between;
+        padding: 10px 3%;
+    }
+
+    .contenierNav {
+        gap: 10px;
+    }
+
+    .contenierNav a {
+        font-size: 12px;
+    }
+
+    .ProfileNav {
+        padding: 8px 12px;
+        font-size: 12px;
+    }
+
+    .MainSell {
+        width: 94%;
+        margin: 22px auto;
+    }
+
+    .Gallery {
+        flex-direction: column;
+    }
+
+    .PhotoGrid img {
+        height: 65px;
+    }
+
+    .ContactInfo {
+        flex-direction: column;
+        
+    }
+
+    .ContactInfo input,
+    .ContactInfo textarea {
+        width: 100%;
+        flex: 1 1 auto;
+        height: 55px;
+    }
+
+}
