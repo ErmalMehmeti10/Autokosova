@@ -1,0 +1,450 @@
+   * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #111419;
+            color: white;
+        }
+
+        /* NAVIGATION */
+
+        nav {
+            min-height: 75px;
+            padding: 12px 6%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: #191c21;
+            border-bottom: 1px solid #303238;
+        }
+
+        .Logo {
+            font-size: 25px;
+            font-weight: 800;
+            color: white;
+        }
+
+        .Logo span {
+            color: #ff7900;
+        }
+
+        nav a {
+            color: #ccc;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ff7900;
+        }
+
+        /* MAIN */
+
+        .Main {
+            width: 90%;
+            max-width: 1350px;
+            margin: 35px auto;
+        }
+
+        /* BREADCRUMB */
+
+        .Breadcrumb {
+            color: #888;
+            font-size: 13px;
+            margin-bottom: 25px;
+        }
+
+        .Breadcrumb span {
+            color: #ff7900;
+        }
+
+        /* HERO */
+
+        .Hero {
+            display: flex;
+            gap: 35px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        /* GALLERY */
+
+        .Gallery {
+            flex: 2 1 550px;
+            display: flex;
+            gap: 14px;
+            height: 390px;
+            min-width: 0;
+        }
+
+        .Thumbnails {
+            display: flex;
+            flex-direction: column;
+            gap: 9px;
+            width: 75px;
+            flex-shrink: 0;
+        }
+
+        .Thumbnail {
+            width: 75px;
+            height: calc((100% - 45px) / 6);
+            object-fit: cover;
+            border-radius: 9px;
+            cursor: pointer;
+            border: 2px solid #353a42;
+            opacity: 0.65;
+            transition: 0.3s;
+        }
+
+        .Thumbnail:hover {
+            opacity: 1;
+            border-color: #ff7900;
+        }
+
+        .Thumbnail.active {
+            opacity: 1;
+            border: 2px solid #ff7900;
+        }
+
+        /* MAIN IMAGE */
+
+        .MainImage {
+            flex: 1;
+            min-width: 0;
+            height: 100%;
+            position: relative;
+            overflow: hidden;
+            border-radius: 16px;
+            background: #1d2229;
+            border: 1px solid #34383e;
+        }
+
+        .MainImage img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: opacity 0.25s;
+        }
+
+        .ImageLabel {
+            position: absolute;
+            top: 18px;
+            left: 18px;
+            background: #ff7900;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .ImageCounter {
+            position: absolute;
+            bottom: 15px;
+            right: 15px;
+            background: rgba(0,0,0,0.7);
+            padding: 8px 13px;
+            border-radius: 8px;
+            font-size: 13px;
+        }
+
+        /* HERO INFO */
+
+        .HeroInfo {
+            flex: 1 1 270px;
+        }
+
+        .Category {
+            color: #ff7900;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+        }
+
+        .HeroInfo h1 {
+            font-size: clamp(32px, 4vw, 48px);
+            margin-bottom: 8px;
+        }
+
+        .Subtitle {
+            color: #9299a3;
+            margin-bottom: 25px;
+        }
+
+        .Price {
+            font-size: 35px;
+            font-weight: 800;
+            color: #ff7900;
+            margin-bottom: 25px;
+        }
+
+        .Price small {
+            font-size: 13px;
+            color: #999;
+            font-weight: normal;
+        }
+
+        .QuickInfo {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 25px;
+        }
+
+        .QuickInfo div {
+            background: #20252c;
+            border: 1px solid #353a42;
+            border-radius: 10px;
+            padding: 12px;
+            flex: 1 1 85px;
+        }
+
+        .QuickInfo small {
+            color: #9299a3;
+            display: block;
+            font-size: 11px;
+        }
+
+        .QuickInfo strong {
+            display: block;
+            margin-top: 5px;
+            font-size: 14px;
+        }
+
+        .Buttons {
+            display: flex;
+            gap: 12px;
+        }
+
+        .ContactBtn {
+            flex: 1;
+            background: #ff7900;
+            color: white;
+            border: none;
+            border-radius: 9px;
+            padding: 14px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .ContactBtn:hover {
+            background: #e66d00;
+        }
+
+        .SaveBtn {
+            width: 50px;
+            background: #252930;
+            color: white;
+            border: 1px solid #414650;
+            border-radius: 9px;
+            font-size: 21px;
+            cursor: pointer;
+        }
+
+        /* SECTIONS */
+
+        .Section {
+            margin-top: 65px;
+        }
+
+        .SectionTitle {
+            font-size: 25px;
+            margin-bottom: 25px;
+        }
+
+        .SectionTitle span {
+            color: #ff7900;
+        }
+
+        /* SPECIFICATIONS */
+
+        .Specifications {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .SpecCard {
+            flex: 1 1 180px;
+            background: #1b2027;
+            border: 1px solid #303640;
+            border-radius: 13px;
+            padding: 22px;
+            transition: 0.3s;
+        }
+
+        .SpecCard:hover {
+            border-color: #ff7900;
+            background: #222831;
+        }
+
+        .SpecIcon {
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+
+        .SpecCard small {
+            color: #9299a3;
+            display: block;
+            margin-bottom: 6px;
+        }
+
+        .SpecCard strong {
+            font-size: 17px;
+        }
+
+        /* DESCRIPTION */
+
+        .Description {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .DescriptionText {
+            flex: 2 1 400px;
+            background: #1b2027;
+            padding: 28px;
+            border-radius: 14px;
+            border: 1px solid #303640;
+        }
+
+        .DescriptionText p {
+            color: #aeb4bd;
+            line-height: 1.9;
+            font-size: 14px;
+        }
+
+        .Features {
+            flex: 1 1 250px;
+            background: #1b2027;
+            padding: 28px;
+            border-radius: 14px;
+            border: 1px solid #303640;
+        }
+
+        .Features h3 {
+            margin-bottom: 20px;
+        }
+
+        .Features p {
+            color: #b8bec7;
+            margin-bottom: 15px;
+            font-size: 14px;
+        }
+
+        .Features span {
+            color: #ff7900;
+            margin-right: 9px;
+        }
+
+        /* SELLER */
+
+        .Seller {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            flex-wrap: wrap;
+            background: linear-gradient(110deg, #252a32, #191e25);
+            border: 1px solid #3a4049;
+            border-radius: 15px;
+            padding: 28px;
+        }
+
+        .Seller h3 {
+            margin-bottom: 7px;
+        }
+
+        .Seller p {
+            color: #9299a3;
+            font-size: 13px;
+        }
+
+        .Seller button {
+            background: #ff7900;
+            color: white;
+            padding: 13px 25px;
+            border: none;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        /* FOOTER */
+
+        footer {
+            margin-top: 70px;
+            padding: 25px;
+            text-align: center;
+            background: #191c21;
+            color: #858b94;
+            font-size: 13px;
+        }
+
+        footer span {
+            color: #ff7900;
+        }
+
+        /* RESPONSIVE */
+
+        @media(max-width: 650px) {
+
+            .Main {
+                width: 92%;
+            }
+
+            nav {
+                padding: 12px 4%;
+            }
+
+            nav a {
+                margin-left: 10px;
+                font-size: 12px;
+            }
+
+            .Gallery {
+                flex-direction: column-reverse;
+                height: auto;
+                gap: 12px;
+            }
+
+            .MainImage {
+                width: 100%;
+                height: 260px;
+                flex: none;
+            }
+
+            .Thumbnails {
+                flex-direction: row;
+                width: 100%;
+                height: 65px;
+                overflow-x: auto;
+                padding-bottom: 4px;
+            }
+
+            .Thumbnail {
+                width: 65px;
+                min-width: 65px;
+                height: 58px;
+            }
+
+            .HeroInfo h1 {
+                font-size: 34px;
+            }
+
+            .Section {
+                margin-top: 45px;
+            }
+        }
